@@ -87,7 +87,7 @@ Through this project, I practised:
 
 ## 👩‍💻 Author
 
-**Your Name**
+Palak Verma
 
 BCA – Data Science & Artificial Intelligence Student
 
